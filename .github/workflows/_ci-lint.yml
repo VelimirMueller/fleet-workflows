@@ -114,14 +114,14 @@ jobs:
 
       - name: Run golangci-lint
         if: inputs.stack == 'go' && inputs.command == '' && hashFiles(format('{0}/.golangci.yml', inputs.working-directory), format('{0}/.golangci.yaml', inputs.working-directory), format('{0}/.golangci.toml', inputs.working-directory)) != ''
-        uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
+        uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
         with:
           version: v2.14.0
           working-directory: ${{ inputs.working-directory }}
 
       - name: Lint the Markdown
         if: inputs.stack == 'docs' && inputs.command == ''
-        uses: DavidAnson/markdownlint-cli2-action@21c1be1b93ad9ed58fa840aacc3f279cde2a72ff # v24.2.0
+        uses: DavidAnson/markdownlint-cli2-action@3ce8f712b5d8f31acd8e201be6d97e3d2bb23eb7 # v25.1.0
         with:
           globs: |
             ${{ inputs.working-directory }}/**/*.md

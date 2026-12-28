@@ -70,7 +70,7 @@ jobs:
 
       - name: Install cargo-llvm-cov
         if: inputs.stack == 'rust' && inputs.command == ''
-        uses: taiki-e/install-action@8cca0918f8471c33515202b73f56ab27f2bed283 # v2.87.29
+        uses: taiki-e/install-action@cb21635faa06ceaf680d847699fdb2eecaf38b39 # v2.91.6
         with:
           tool: cargo-llvm-cov
 
